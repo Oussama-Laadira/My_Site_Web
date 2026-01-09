@@ -1,0 +1,250 @@
+#body-max {
+    position: relative;
+    min-height: 100vh;
+    padding: 100px 20px;
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222;
+
+    /* الخلفية الكبيرة للشعار */
+    background-image: url('G-Ops-PNG.png');
+    background-repeat: no-repeat;
+    background-position: center 20%; 
+    background-size: contain;
+    background-attachment: fixed; 
+    background-color: #cbe7ea;
+}
+
+
+
+#titre {
+    color:black;
+}
+.Frem {
+    position: fixed;  
+    top: 20px;                       
+    left: 50%;                       
+    transform: translateX(-50%);     
+    z-index: 100;                    
+    background-color:#D8D2C7;
+    border-radius: 75px;
+    display: inline-flex;  
+    justify-content: center;
+    align-items: center;
+    gap: 15px;            
+    padding: 6px 12px;     
+    width: auto;           
+    max-width: none;       
+    min-width: auto;       
+}
+
+.Frem a {
+    text-decoration: none;
+    color:#050505;
+    padding: 8px 16px;
+    border-radius: 12px;
+    transition: all 0.4s ease;
+}
+.Frem a:hover {
+    color: #050505;
+    background-color: #ffffff;
+}
+.Frem_container {
+    display: flex;        
+    gap: 20px;            
+    justify-content: center; 
+    margin-top: 50px;
+}
+@keyframes pulseBox {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.Fremm {
+    background-color:#D8D2C7;
+    border-radius: 20px;
+    align-items: center;
+    gap: 50px;       
+    max-width: 450px; 
+    min-width: 200px;
+    padding: 10px 20px;
+    animation: pulseBox 5s ease-in-out infinite;
+}
+
+.Fremm:hover {
+    background-color: #ffffff;
+    transform: scale(1.05);
+    transition: all 0.6s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+#page_Service {
+    background-color:#cbe7ea ;
+    padding-top: 125px;
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222;
+}
+#Fream {
+    color: #729ea8;
+    background-color: #ffff;
+    max-width: 700px;
+    border-radius:25px;
+    padding:10px;
+    text-align: center;
+    margin: 20px auto; 
+}
+.cards{
+    display: flex;
+    flex-direction: column;   /* يخليهم واحد فوق واحد */
+    gap: 30px;                /* فراغ بين الكاردات */
+    max-width: 1200px;
+    margin: 50px auto;
+}
+@keyframes slideInLeft {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+#card1 {
+  background-color:#e8e4de ;
+  border-radius: 20px;
+  align-items: center;
+  gap: 100px;       
+  max-width: 550px; 
+  min-width: 250px;
+  padding: 15px 30px;
+  margin-left: auto;
+
+  /* دخول من اليمين */
+  animation: slideInRight 4s ease-out forwards;
+}
+
+#card2 {
+  background-color:#e8e4de ;
+  border-radius: 20px;
+  align-items: center;
+  gap: 100px;       
+  max-width: 550px; 
+  min-width: 250px;
+  padding: 15px 30px;
+  margin-right: auto;
+
+  /* دخول من اليسار */
+  animation: slideInLeft 4s ease-out forwards;
+  animation-delay: 1s; /* تأخير بسيط لزيادة الجمالية */
+}
+#card1:hover{
+    background-color: #ffffff;
+    transform: scale(1.05);
+    transition: all 0.6s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+#card2:hover{
+    background-color: #ffffff;
+    transform: scale(1.05);
+    transition: all 0.6s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+#Page_Team{
+    background-color: #D8D2C7;
+    padding-top: 125px;
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222;
+}
+#Fream {
+    color: #729ea8;
+    background-color: #ffff;
+    max-width: 700px;
+    border-radius:25px;
+    padding:10px;
+    text-align: center;
+    margin: 20px auto;         
+}
+#One {
+    background-color: #fff;
+    max-width: 1200px;
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    font-family: Arial, sans-serif;
+}
+#One:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+#Tow {
+    background-color: #fff;
+    max-width: 1200px;
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    font-family: Arial, sans-serif;
+    margin-top: 50px;
+}
+#Tow:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+a {
+    color: #000;
+    text-decoration: none;
+}
+a:hover{
+    color:#729ea8;
+}
+#Page_Contact{
+    background-color: #729ea8;
+    padding-top: 125px;
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222;
+}
+.C {
+    color: #000;
+    text-decoration: none;
+}
+.C:hover{
+    color:#E8DFCA;
+}
+#body-max {
+    position: relative;
+    min-height: 100vh;
+    padding: 100px 20px;
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222;
+
+    /* الخلفية الكبيرة للشعار */
+    background-image: url('G-Ops-PNG.png');
+    background-repeat: no-repeat;
+    background-position: center 20%; 
+    background-size: contain;
+    background-attachment: fixed; 
+    background-color: #cbe7ea;
+}
+
+

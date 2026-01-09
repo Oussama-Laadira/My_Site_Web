@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ملخص تقرير التدريب — Direction Générale des Impôts (Safi)</title>
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#3b82f6; --muted:#94a3b8; --text:#e6eef8;
+      --card-bg: linear-gradient(135deg, rgba(11,18,32,0.9), rgba(8,12,20,0.85));
+      --radius:14px;
+      font-family: "Segoe UI", Tahoma, Arial, "Noto Naskh Arabic", sans-serif;
+    }
+    html,body{height:100%; margin:0; background:linear-gradient(180deg,#071029 0%, #081628 100%); color:var(--text);}
+    .container{max-width:1100px; margin:28px auto; padding:24px;}
+    header{display:flex;gap:16px;align-items:center;margin-bottom:18px}
+    .logo{
+      width:84px;height:84px;border-radius:12px;
+      background:linear-gradient(135deg,#1e3a8a,#06b6d4);display:flex;align-items:center;justify-content:center;
+      box-shadow:0 6px 18px rgba(3,7,18,0.6);font-weight:700;font-size:20px;color:white;
+    }
+    h1{font-size:22px;margin:0}
+    p.lead{color:var(--muted);margin:4px 0 0;font-size:14px}
+    .layout{display:grid; grid-template-columns: 300px 1fr; gap:18px;}
+    nav{background:var(--card); padding:16px; border-radius:var(--radius); box-shadow:0 6px 20px rgba(2,6,23,0.6);}
+    nav h3{margin-top:0;color:var(--accent)}
+    nav ul{list-style:none;padding:0;margin:10px 0 0}
+    nav li{margin:8px 0}
+    nav a{color:var(--text); text-decoration:none; font-size:14px}
+    .card{background:var(--card); padding:20px; border-radius:var(--radius); box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    section h2{color:var(--accent); margin-top:0}
+    .meta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px;color:var(--muted); font-size:13px}
+    .badge{background:rgba(255,255,255,0.03); padding:6px 10px;border-radius:8px}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    ul.points{margin:8px 0 16px;padding-left:18px;color:var(--text)}
+    .box{background:rgba(255,255,255,0.02); padding:12px;border-radius:10px;margin:12px 0}
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+    /* Printable adjustments */
+    @media (max-width:900px){
+      .layout{grid-template-columns:1fr; }
+      nav{order:2}
+    }
+    code.kv{background:rgba(0,0,0,0.35);padding:6px;border-radius:6px;color:#dbeafe}
+    .qa{display:flex;gap:12px;align-items:flex-start}
+    .qa .q{font-weight:700;color:#c7f9ff}
+    .swot-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .swot-item{padding:10px;border-radius:8px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02))}
+    .speak-note{background:linear-gradient(90deg, rgba(59,130,246,0.08), rgba(59,130,246,0.02));padding:10px;border-left:4px solid rgba(59,130,246,0.4);border-radius:8px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">DGI</div>
+      <div>
+        <h1>ملخص وتحليل تقرير تدريب — Direction Générale des Impôts (Subdivision Safi)</h1>
+        <p class="lead">ملخّص موجز، شرح منظم حسب الفصول، نقاط للمناقشة، أسئلة متوقعة وملاحظات للعرض الشفوي — جاهز للشرح أمام الأستاذ.</p>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav class="card" aria-label="تنقل">
+        <h3>محتويات الموقع</h3>
+        <ul>
+          <li><a href="#overview">نظرة عامة (ملخص تنفيذي)</a></li>
+          <li><a href="#chap1">الفصل 1 — DGI: تعريف وتاريخ وتنظيم</a></li>
+          <li><a href="#chap2">الفصل 2 — الخدمة الخاصة: مهام وتجربة</a></li>
+          <li><a href="#chap3">الفصل 3 — الوثائق والملاحق (ضرائب: CSS/TH/TVA..)</a></li>
+          <li><a href="#chap4">الفصل 4 — دليل إدارة CPU</a></li>
+          <li><a href="#chap5">الفصل 5 — تجربة التدرّيب والمهام</a></li>
+          <li><a href="#chap6">الفصل 6 — التحليل النقدي (SWOT)</a></li>
+          <li><a href="#questions">أسئلة متوقعة وإجابات</a></li>
+          <li><a href="#presentation">ملاحظات للعرض الشفوي (سريع)</a></li>
+          <li><a href="#recommend">توصيات عملية للورقة النهائية</a></li>
+        </ul>
+        <div style="margin-top:12px;color:var(--muted);font-size:13px">
+          <div><span class="badge">المدة</span> 14/07/2025 – 09/08/2025</div>
+          <div><span class="badge">المتدرّبة</span> زينب لقدّاشي</div>
+          <div><span class="badge">المكان</span> Subdivision Safi — DGI</div>
+        </div>
+      </nav>
+
+      <main>
+        <!-- Overview -->
+        <section id="overview" class="card">
+          <h2>نظرة عامة — ملخص تنفيذي</h2>
+          <div class="meta">
+            <div class="badge">الهدف</div>
+            <div class="badge">اكتساب تجربة عملية في الإدارة الضريبية</div>
+          </div>
+          <p>
+            هذا التقرير يرصد تجربة تدريب استمرّت أربعة أسابيع داخل <strong>المديرية
+            العامة للضرائب (DGI)</strong> – Subdivision Safi. الهدف المركزي كان ملاحظة آليات
+            عمل الإدارة الضريبية marocain، المشاركة في استقبال ومتابعة ملفات المكلفين،
+            والتعرّف على نظام المعلومات الضريبي (SIT) وعمليات التحصيل والرقابة.
+          </p>
+
+          <div class="box">
+            <strong>أهم النتائج المختصرة:</strong>
+            <ul class="points">
+              <li>تنظيم إداري واضح مع توجه تدريجي نحو الرقمنة (SIT).</li>
+              <li>أهمية العنصر البشري في جودة الخدمة ومواجهة تحديات التوعية لدى المكلفين.</li>
+              <li>فرص لتحسين واجهة SIT وأتمتة مهام متكرّرة.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Chapter 1 -->
+        <section id="chap1" class="card" style="margin-top:14px">
+          <h2>الفصل 1 — المديرية العامة للضرائب (DGI) في المغرب</h2>
+          <p><strong>محتوى الفقرة:</strong> تعريف، أصول تاريخية، إطار تشريعي، هيكل تنظيمي ووظائف (تحصيل، تحديد الأساسات، الرقابة)</p>
+
+          <div class="grid-2">
+            <div>
+              <h3>الشرح المبسّط</h3>
+              <ul class="points">
+                <li><strong>تعريف:</strong> DGI هي جهاز الدولة المركزي المسؤول عن تحصيل الموارد الضريبية وتمويل السياسات العمومية.</li>
+                <li><strong>تطور:</strong> توحيد النظام الضريبي بعد الاستقلال، واعتماد قانون عام للضرائب (CGI) منذ 2007 وتحديثات لاحقة.</li>
+                <li><strong>هيكل:</strong> مستوى مركزي (رباط)، جهوي، محلي (subdivisions، مراكز، مكاتب). فيها وظائف متخصصة: assiette (تحديد الأساس)، recouvrement (التحصيل)، contrôle (التحقق والرقابة).</li>
+              </ul>
+            </div>
+            <div>
+              <h3>نقاط للشرح أمام الأستاذ</h3>
+              <ul class="points">
+                <li>علّل لماذا وجود DGI مركزي مهم لسياسة مالية متسقة (رابط مع MEF).</li>
+                <li>اذكر أمثلة للإصلاحات التشريعية (CGI، LPF) وتأثيرها على العمل اليومي.</li>
+                <li>وضّح دور الرقمنة (SIT) في تحسين الأداء وقياس مؤشرات الأداء.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Chapter 2 -->
+        <section id="chap2" class="card" style="margin-top:14px">
+          <h2>الفصل 2 — الخدمة الخاصة (Service Particulier): التنظيم و المهام</h2>
+          <p><strong>محتوى:</strong> تعريف الخدمة، مهامها الأساسية، أهميتها، وتجربة المتدرّبة داخلها.</p>
+
+          <div class="grid-2">
+            <div>
+              <h3>ملخّص المهام</h3>
+              <ul class="points">
+                <li>معالجة الملفات الضريبية ذات الطبيعة الخاصة/المعقّدة.</li>
+                <li>إجراء رقابات خاصة والتعامل مع القضايا والجنايات الضريبية.</li>
+                <li>متابعة التقاضي والـ contentieux والتنسيق مع الجهات الأخرى.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>تجربة المتدرّبة (أهم ما اكتسبته)</h3>
+              <ul class="points">
+                <li>مشاركة في إنشاء 25 ملف جديد (فحص الوثائق، إدخال بيانات SIT، إصدار شهادات).</li>
+                <li>المشاركة في عمليات ضبط المطالبات، والتعرف على إجراءات الرد على الشكايات.</li>
+                <li>اكتساب حس الدقّة والمنهجية في معالجة الملفات المعقدة.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Chapter 3 -->
+        <section id="chap3" class="card" style="margin-top:14px">
+          <h2>الفصل 3 — الوثائق والملاحق: CSS، TH، TVA، IR، Restitution</h2>
+          <p>شرح مبسّط لكل وثيقة وكيفية استعمالها داخل العمل الإداري.</p>
+
+          <div class="box">
+            <h3>CSS (Contribution Sociale de Solidarité)</h3>
+            <p>وثيقة مرتبطة بالإعفاءات أو مساهمات على البناء الشخصي — جدول التعريف بالرسوم حسب المساحة (مثال: ≤300 م² معفى، 301–400 = 60 درهم/م² ...).</p>
+          </div>
+
+          <div class="box">
+            <h3>TH / TSC — شهادة الإقرار بالضريبة المحلية</h3>
+            <p>شهادة تثبت الوضعية بالنسبة للضريبة على السكن والضرائب البلدية — تُستعمل في معاملات البيع/الشراء والإجراءات الإدارية.</p>
+          </div>
+
+          <div class="box">
+            <h3>TVA / IR / Déclaration d'existence (المادة 148 CGI)</h3>
+            <p>نماذج للإقرار بالوجود والبدء بالأنشطة: آليات جمع VAT، احتساب IR وتقديم التصاريح حسب القانون العام للضرائب.</p>
+          </div>
+
+          <div class="box">
+            <h3>Restitution de l'IR (استرداد ضريبة الدخل لملكية السكن)</h3>
+            <p>شروط الاستفادة، الإجراءات، فترة حفظ 4 سنوات قبل هبة/بيع العقار دون استرجاع المنافع.</p>
+          </div>
+        </section>
+
+        <!-- Chapter 4 -->
+        <section id="chap4" class="card" style="margin-top:14px">
+          <h2>الفصل 4 — دليل مساعدة مديري ملفات CPU (Contribution Professionnelle Unique)</h2>
+          <p>هذا الفصل يقدّم دليلًا عمليًا لإجراءات CPU: التسجيل، احتساب المعاملات، الرسوم الإضافية، والتحقق عبر SIT وSIMPL.</p>
+
+          <div>
+            <h3>نقاط مفتاحية</h3>
+            <ul class="points">
+              <li>الشروط: سقف رقم المعاملات (مثال: ≤2,000,000 درهم للتجارة).</li>
+              <li>معاملات وأنواع المهن — جداول معاملات حسب القطاعات (توضّح النسب المختلفة لكل فئة).</li>
+              <li>حقوق/رسوم تكميلية حسب شريحة الدخل.</li>
+              <li>آليات التحقق: تسلسل فحص البيانات عبر SIT ثم SIMPL، وثيقة الربط مع CNSS للتحقّق من حالة التغطية الصحية.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Chapter 5 -->
+        <section id="chap5" class="card" style="margin-top:14px">
+          <h2>الفصل 5 — تجربة التدريب: الإطار، المهمات والأدوات</h2>
+          <p>تفصيل يومي، أدوات العمل (SIT، أوفيس، البريد، تذاكر الدعم)، ومهام الاستقبال والتوثيق والرقابة على الملفات.</p>
+
+          <div class="grid-2">
+            <div>
+              <h3>إطار ومهام</h3>
+              <ul class="points">
+                <li>الدوام: 8:00–16:00، 40 ساعة/أسبوع.</li>
+                <li>مهمات يومية: استقبال المكلفين — إدخال ملفات — إصدار الشهادات — تحديث السجلات.</li>
+                <li>مشاركة في 4 اجتماعات تنسيق، وأنشطة توثيق داخلية (دليل الاستقبال، مراجعة الإجراءات).</li>
+              </ul>
+            </div>
+            <div>
+              <h3>أدوات ومهارات مكتسبة</h3>
+              <ul class="points">
+                <li>إتقان أساسيات SIT: إنشاء/البحث/تأكيد التصاريح ومتابعة المدفوعات.</li>
+                <li>مهارات تواصل مع المكلفين، تدبير الضغوط، وضبط سلوك خدمة عمومية.</li>
+                <li>التعامل مع سجلات يدوية وإلكترونية لضمان المتابعة والتتبع.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Chapter 6 -->
+        <section id="chap6" class="card" style="margin-top:14px">
+          <h2>الفصل 6 — التحليل النقدي والملاحظات (SWOT)</h2>
+
+          <div class="swot-grid" style="margin-top:10px">
+            <div class="swot-item">
+              <h4>القوى (Strengths)</h4>
+              <ul class="points">
+                <li>فريق عمل متعاون وذي خبرة.</li>
+                <li>بنية تحتية تقنية جيدة وأجهزة حديثة إلى حد ما.</li>
+                <li>التزام بخدمة المواطن وجودة الاستقبال.</li>
+              </ul>
+            </div>
+            <div class="swot-item">
+              <h4>الفرص (Opportunities)</h4>
+              <ul class="points">
+                <li>توسيع الخدمات الرقمية وتطوير واجهة SIT.</li>
+                <li>أتمتة المهام الروتينية، واستخدام تحليلات الأداء.</li>
+                <li>تعاون مع CNSS لتبسيط إجراءات CPU.</li>
+              </ul>
+            </div>
+            <div class="swot-item">
+              <h4>الضعف (Weaknesses)</h4>
+              <ul class="points">
+                <li>ضغط الميزانية يعيق التكوين وشراء برمجيات متقدمة.</li>
+                <li>بحاجة لتطوير واجهة المستخدم وسرعة الاستجابة في SIT.</li>
+              </ul>
+            </div>
+            <div class="swot-item">
+              <h4>التهديدات (Threats)</h4>
+              <ul class="points">
+                <li>تزايد توقعات المواطنين نحو خدمات 24/7.</li>
+                <li>تسرب الكفاءات نحو القطاع الخاص.</li>
+                <li>مخاطر أمنية لحماية بيانات المكلفين (حاجة لتعزيز الوعي الأمني).</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Questions -->
+        <section id="questions" class="card" style="margin-top:14px">
+          <h2>أسئلة متوقعة من الأستاذ مع إجابات موجزة</h2>
+
+          <div class="box">
+            <div class="qa"><div class="q">س1:</div><div>لماذا اخترت DGI لعمل ال
